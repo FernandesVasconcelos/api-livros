@@ -20,11 +20,11 @@ body {
   }
 
   .disponivel {
-    color: green;
+    color: rgb(70, 158, 70);
     font-weight: bold;
   }
 
   .emprestado {
-    color: red;
+    color: rgb(216, 84, 84);
     font-weight: bold;
   }
